@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的個人介紹</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "微軟正黑體", sans-serif;
+            background: linear-gradient(135deg, #dbeafe, #fce7f3);
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+        }
+
+        .container {
+            background: white;
+            max-width: 650px;
+            width: 100%;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .avatar {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #bfdbfe;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: #2563eb;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: #3b82f6;
+            margin: 25px 0 12px;
+        }
+
+        p {
+            line-height: 1.8;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #dbeafe;
+            color: #1d4ed8;
+            padding: 8px 15px;
+            border-radius: 20px;
+            margin: 5px;
+        }
+
+        .contact {
+            margin-top: 25px;
+            padding: 15px;
+            background: #eff6ff;
+            border-radius: 12px;
+        }
+
+        footer {
+            margin-top: 25px;
+            color: #888;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img class="avatar"
+             src="https://placehold.co/200x200"
+             alt="個人照片">
+
+        <h1>你好！我是王小明</h1>
+        <p>一位熱愛學習、充滿熱情的人</p>
+
+        <h2>🙋 關於我</h2>
+        <p>
+            大家好！我叫王小明，目前是一名學生。
+            我喜歡探索新事物，也喜歡挑戰自己，
+            希望透過不斷學習讓自己變得更好。
+        </p>
+
+        <h2>❤️ 我的興趣</h2>
+        <span class="tag">聽音樂</span>
+        <span class="tag">打籃球</span>
+        <span class="tag">看電影</span>
+        <span class="tag">旅遊</span>
+
+        <h2>💻 我的技能</h2>
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">JavaScript</span>
+
+        <div class="contact">
+            <h2>📧 聯絡我</h2>
+            <p>Email：example@gmail.com</p>
+        </div>
+
+        <footer>
+            © 2026 我的個人介紹網頁
+        </footer>
+    </div>
+
+</body>
+</html>
